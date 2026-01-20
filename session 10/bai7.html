@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Blog</title>
+    <link rel="stylesheet" href="bai7style.css">
+</head>
+
+<body>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f9f7f2;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .header {
+            background-color: #1a1a1a;
+            color: #ffcc00;
+            padding: 15px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 50px 20px;
+            flex: 1;
+        }
+
+
+        .card {
+            background-color: white;
+            width: 350px;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            /* Đổ bóng nhẹ */
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-title {
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+
+        .title-yellow {
+            color: #d4a017;
+        }
+
+        .title-orange {
+            color: #c38d1a;
+        }
+
+        .title-gold {
+            color: #b8860b;
+        }
+
+        .card-text {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+
+        .card-image img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+
+        .footer {
+            background-color: #1a1a1a;
+            color: #888;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+        }
+
+        .footer a {
+            color: #888;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+    </style>
+
+    <header class="header">
+        <div class="logo">Food Blog</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Recipes</a>
+            <a href="#">Menu</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2 class="card-title title-yellow">Món Khai Vị</h2>
+            <p class="card-text">
+                Appetizer (món khai vị) là món ăn hoặc đồ uống nhỏ, nhẹ
+                nhàng phục vụ trước bữa chính nhằm kích thích vị giác,
+                "đánh thức" sự thèm ăn cho các món tiếp theo trong bữa
+                tiệc. Chúng có thể nóng hoặc lạnh, khẩu phần nhỏ, và có
+                ở nhiều nền ẩm thực khác nhau (như gỏi, nem ở Việt
+                Nam, hoặc phô mai, bánh quy ở phương Tây), giúp mở
+                đầu bữa ăn một cách hấp dẫn. Món khai vị mang đến
+                những trải nghiệm thú vị giúp thực khách cảm nhận được
+                sự đặc biệt của bữa tiệc ngay từ đầu.
+            </p>
+            <div class="card-image">
+                <img src="./monkhaivi.jpg" alt="Appetizer">
+            </div>
+        </div>
+
+        <div class="card">
+            <h2 class="card-title title-orange">Món Chính</h2>
+            <p class="card-text">
+
+                Main course (món chính) là phần quan trọng nhất, thịnh
+                soạn nhất trong một bữa ăn nhiều món, thường được
+                phục vụ sau món khai vị (như súp, gỏi, salad) và trước
+                món tráng miệng. Món chính cung cấp dinh dưỡng và
+                năng lượng chính, thường tập trung vào thịt, cá hoặc hải
+                sản được chế biến đa dạng như nướng, xào, kho, hấp.
+                Tùy theo phong cách ẩm thực Món chính không chỉ mang
+                đến sự phong phú về hương vị mà còn giúp thực khách
+                cảm nhận được sự tinh tế trong ẩm thực.
+            </p>
+            <div class="card-image">
+                <img src="./monchinh.jpg" alt="Main Dish">
+            </div>
+        </div>
+
+        <div class="card">
+            <h2 class="card-title title-gold">Món Tráng Miệng</h2>
+            <p class="card-text">
+                Món tráng miệng là món ăn ngọt hoặc món nhẹ được
+                dùng sau bữa ăn chính, nhằm kết thúc bữa ăn một cách
+                trọn vẹn, làm sạch vị giác, và thường bao gồm các loại
+                bánh, kem, trái cây, sô cô la, chè, hoặc sữa chua. Món
+                tráng miệng không chỉ giúp làm dịu đi vị giác mà còn
+                mang đến sự hài lòng cho thực khách, khép lại bữa ăn
+                trong một cảm giác ngon miệng và thoải mái. Vị ngọt của
+                món tráng miệng kích hoạt giải phóng endorphin trong
+                não, tạo cảm giác hạnh phúc và thư giãn sau bữa ăn.
+            </p>
+            <div class="card-image">
+                <img src="./montrangmieng.jpg" alt="Dessert">
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-left">© 2026 Food Blog. All rights reserved.</div>
+        <div class="footer-right">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>

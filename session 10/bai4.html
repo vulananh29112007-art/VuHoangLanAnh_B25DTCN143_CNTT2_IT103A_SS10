@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xây dựng giao diện Page FnB ứng dụng flexbox</title>
+</head>
+
+<body>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #F7F5F1;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .header {
+            background-color: #1E1E1E;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        .header nav {
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .header nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 18px;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+
+        .dish {
+            background-color: white;
+            margin: 0 auto 30px auto;
+            width: 50%;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .dish:hover {
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .dish img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .dish h2 {
+            font-size: 15px;
+            margin: 8px 0;
+            text-align: center;
+        }
+
+        .dish p {
+            font-size: 10px;
+            text-align: center;
+        }
+
+        .dish .add {
+            text-align: center;
+            color: #C49E41;
+        }
+
+        h2 {
+            font-size: 16px;
+            margin-bottom: 15px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .section {
+            background-color: white;
+            margin: 20px auto;
+            width: 70%;
+            height: 60px;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .section:hover {
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .section h3 {
+            font-size: 14px;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .section p {
+            font-size: 10px;
+        }
+
+        .footer {
+            background-color: #1E1E1E;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+    </style>
+    <div class="header">
+        <nav>
+            Gourmet Insights
+        </nav>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Posts</a>
+            <a href="#">Contact</a>
+        </nav>
+    </div>
+    <h1>Bài Viết Nổi Bật</h1>
+    <div class="dish">
+        <img src="./Lobster Bisque.avif" alt="Lobster Bisque">
+        <h2>Nghệ Thuật Plating Trong Fine Dining</h2>
+        <p>Khám phá các đầu bếp hàng đầu chế biến món ăn thành tác phẩm nghệ thuật, từ kỹ thuật cơ bản đến sáng tạo đỉnh
+            cao.</p>
+        <div class="add">
+            <p>Đọc thêm ⟶</p>
+        </div>
+    </div>
+    <h2>Các Bài Viết Khác</h2>
+    <div class="section">
+        <h3>Bí Quyết Chọn Nguyên Liệu Cao Cấp</h3>
+        <p>Từ Wangyu Nhật Bản đến hải sản tươi sống, học cách chọn nguyên liệu để tạo nên món ăn hoàn hảo.</p>
+    </div>
+    <div class="section">
+        <h3>Xu Hướng Ẩm Thực 2025</h3>
+        <p>Những phong cách plating mới và nguyên liệu đang lên ngôi trong thế giới Fine Dining.</p>
+    </div>
+    <div class="section">
+        <h3>Hành Trình Của Một Đầu Bếp Mechelin</h3>
+        <p>Chia sẻ từ đầu bếp từng đạt sao Mechelin về đam mê và thử thách trong bếp.</p>
+    </div>
+    <div class="footer">
+        <p>&copy; 2025 Gourmet Insights. All rights reserved.</p>
+    </div>
+</body>
+
+</html>

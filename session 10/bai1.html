@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xây dựng giao diện menu món ăn</title>
+</head>
+
+<body>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            padding: 20px;
+            background-color: #F4F4F4;
+        }
+
+        .menu-item {
+            text-align: center;
+            margin: 0 15px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .photo img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+    </style>
+    <div class="container">
+        <div class="menu-item">
+            <div class="photo">
+                <img src="./vegetable salad.jpeg" alt="Món ăn 1">
+            </div>
+            <p>Vegetable Salad</p>
+        </div>
+        <div class="menu-item">
+            <div class="photo">
+                <img src="./pasta with tomato and basil.webp" alt="Món ăn 2">
+            </div>
+            <p>Pasta With Tomato and Basil</p>
+        </div>
+        <div class="menu-item">
+            <div class="photo">
+                <img src="./fruit salad.jpg" alt="Món ăn 3">
+            </div>
+            <p>Fruit Salad</p>
+        </div>
+        <div class="menu-item">
+            <div class="photo">
+                <img src="./india egg curry.jpg" alt="Món ăn 4">
+            </div>
+            <p>India Egg Curry</p>
+        </div>
+    </div>
+</body>
+
+</html>
